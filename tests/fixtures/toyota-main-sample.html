@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>片道レンタカー掲載一覧（構造検証用合成フィクスチャ）</title>
+</head>
+<body>
+  <section class="block_area_fee">
+    <p>最大48時間まで利用可能。ワンウェイ料金は、基本料金に含まれます。免責補償料1,100円/24時間（任意）。</p>
+  </section>
+
+  <nav class="shoplist-links">
+    <a href="shoplist/demo-tokyo.html">デモレンタリース東京</a>
+    <a href="shoplist/demo-aichi.html">デモレンタリース愛知</a>
+    <a href="shoplist/demo-osaka.html">デモレンタリース大阪</a>
+  </nav>
+
+  <!-- 出発エリア順タブ（パーサーが優先して読み込む） -->
+  <ul id="service-items-shop-type-start">
+    <li class="service-item">
+      <div class="service-item__body">
+        <div class="service-item__shop-start"><p>デモレンタリース東京 デモ東京中央駅前店 <small>（東京都 千代田区）</small></p></div>
+        <div class="service-item__shop-return"><p>デモレンタリース大阪 返却可能店舗 <small>（下記参照）</small></p></div>
+        <div class="service-item__date"><p>2026年12月10日 ～ 12月14日</p></div>
+        <div class="service-item__info__car-type"><p>カローラツーリングHV デモ500わ0001</p></div>
+        <div class="service-item__info__condition"><p>禁煙 AT ETC 5人乗り</p></div>
+        <div class="service-item__reserve-shop">デモ東京中央駅前店</div>
+        <div class="service-item__reserve-tel">03-0000-0001</div>
+      </div>
+    </li>
+    <!-- 重複排除テスト用の同一車両 -->
+    <li class="service-item">
+      <div class="service-item__body">
+        <div class="service-item__shop-start"><p>デモレンタリース東京 デモ東京中央駅前店 <small>（東京都 千代田区）</small></p></div>
+        <div class="service-item__shop-return"><p>デモレンタリース大阪 返却可能店舗 <small>（下記参照）</small></p></div>
+        <div class="service-item__date"><p>2026年12月10日 ～ 12月14日</p></div>
+        <div class="service-item__info__car-type"><p>カローラツーリングHV デモ500わ0001</p></div>
+        <div class="service-item__info__condition"><p>禁煙 AT ETC 5人乗り</p></div>
+        <div class="service-item__reserve-shop">デモ東京中央駅前店</div>
+        <div class="service-item__reserve-tel">03-0000-0001</div>
+      </div>
+    </li>
+    <li class="service-item">
+      <div class="service-item__body">
+        <div class="service-item__shop-start"><p>デモレンタリース大阪 デモ大阪みなみ店 <small>（大阪府 大阪市）</small></p></div>
+        <div class="service-item__shop-return"><p>デモレンタリース東京 返却可能店舗 <small>（下記参照）</small></p></div>
+        <div class="service-item__date"><p>2026年12月11日 ～ 12月16日</p></div>
+        <div class="service-item__info__car-type"><p>プリウス デモ300わ0002</p></div>
+        <div class="service-item__info__condition"><p>禁煙 AT 4WD</p></div>
+        <div class="service-item__reserve-shop">デモ大阪みなみ店</div>
+        <div class="service-item__reserve-tel">06-0000-0002</div>
+      </div>
+    </li>
+    <li class="service-item">
+      <div class="service-item__body">
+        <div class="service-item__shop-start"><p>デモレンタリース東京 デモ新宿西口店 <small>（東京都 新宿区）</small></p></div>
+        <div class="service-item__shop-return"><p>デモレンタリース愛知 返却可能店舗 <small>（下記参照）</small></p></div>
+        <div class="service-item__date"><p>2026年12月12日 ～ 12月15日</p></div>
+        <div class="service-item__info__car-type"><p>ヤリスクロスHV デモ500わ0003</p></div>
+        <div class="service-item__info__condition"><p>禁煙 AT ETC</p></div>
+        <div class="service-item__reserve-shop">デモ新宿西口店</div>
+        <div class="service-item__reserve-tel">03-0000-0003</div>
+      </div>
+    </li>
+    <li class="service-item">
+      <div class="service-item__body">
+        <div class="service-item__shop-start"><p>デモレンタリース愛知 デモ名古屋駅東店 <small>（愛知県 名古屋市）</small></p></div>
+        <div class="service-item__shop-return"><p>デモレンタリース東京 返却可能店舗 <small>（下記参照）</small></p></div>
+        <div class="service-item__date"><p>2026年12月13日 ～ 12月17日</p></div>
+        <div class="service-item__info__car-type"><p>ノア 車両番号0004</p></div>
+        <div class="service-item__info__condition"><p>禁煙 AT 7人乗り</p></div>
+        <div class="service-item__reserve-shop">デモ名古屋駅東店</div>
+        <div class="service-item__reserve-tel">052-000-0004</div>
+      </div>
+    </li>
+    <!-- 受付終了（show-entry-end）判定検証用 -->
+    <li class="service-item">
+      <div class="service-item__body show-entry-end">
+        <div class="service-item__shop-start"><p>デモレンタリース東京 デモ池袋駅前店 <small>（東京都 豊島区）</small></p></div>
+        <div class="service-item__shop-return"><p>デモレンタリース大阪 返却可能店舗 <small>（下記参照）</small></p></div>
+        <div class="service-item__date"><p>2026年12月10日 ～ 12月12日</p></div>
+        <div class="service-item__info__car-type"><p>クラウンスポーツHV デモ300わ0005</p></div>
+        <div class="service-item__info__condition"><p>禁煙 AT</p></div>
+        <div class="service-item__reserve-shop">デモ池袋駅前店</div>
+        <div class="service-item__reserve-tel">03-0000-0005</div>
+      </div>
+    </li>
+  </ul>
+
+  <!-- 返却エリア順タブ（重複出力されても start 側優先で二重計上されないことを検証） -->
+  <ul id="service-items-shop-type-return">
+    <li class="service-item">
+      <div class="service-item__body">
+        <div class="service-item__shop-start"><p>デモレンタリース東京 デモ東京中央駅前店 <small>（東京都 千代田区）</small></p></div>
+        <div class="service-item__shop-return"><p>デモレンタリース大阪 返却可能店舗 <small>（下記参照）</small></p></div>
+        <div class="service-item__date"><p>2026年12月10日 ～ 12月14日</p></div>
+        <div class="service-item__info__car-type"><p>カローラツーリングHV デモ500わ0001</p></div>
+        <div class="service-item__info__condition"><p>禁煙 AT ETC 5人乗り</p></div>
+        <div class="service-item__reserve-shop">デモ東京中央駅前店</div>
+        <div class="service-item__reserve-tel">03-0000-0001</div>
+      </div>
+    </li>
+  </ul>
+</body>
+</html>
