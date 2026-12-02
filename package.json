@@ -8,6 +8,8 @@
     "start": "node dist/server/index.js",
     "refresh": "tsx scripts/refresh.ts",
     "build": "vite build && tsc -p tsconfig.server.json",
+    "build:demo-data": "tsx scripts/build-demo-catalog.ts",
+    "build:pages": "npm run build:demo-data && vite build --mode pages",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test:e2e": "playwright test"

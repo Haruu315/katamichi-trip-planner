@@ -1,4 +1,5 @@
 import type { Listing, Photo } from '../../core/models.js';
+import { resolveAssetUrl } from './client-api.js';
 
 const BODY_SILHOUETTE: Record<string, string> = {
   セダン: '/vehicles/silhouette-sedan.svg',
@@ -11,7 +12,7 @@ const BODY_SILHOUETTE: Record<string, string> = {
 };
 
 export function fallbackSilhouetteFor(body: string | null): string {
-  return (body && BODY_SILHOUETTE[body]) || '/vehicles/silhouette-default.svg';
+  return resolveAssetUrl((body && BODY_SILHOUETTE[body]) || '/vehicles/silhouette-default.svg');
 }
 
 export function primaryPhotoFor(
@@ -21,7 +22,7 @@ export function primaryPhotoFor(
   const exact = photos[listing.vehicle]?.[0];
   if (exact) {
     return {
-      url: exact.url,
+      url: resolveAssetUrl(exact.url),
       photo: exact,
       isSilhouette: false,
       alt: `${listing.label}の外観（代表画像）`,
@@ -30,7 +31,7 @@ export function primaryPhotoFor(
   const bySeries = photos[listing.series]?.[0];
   if (bySeries) {
     return {
-      url: bySeries.url,
+      url: resolveAssetUrl(bySeries.url),
       photo: bySeries,
       isSilhouette: false,
       alt: `${listing.label}のシリーズ代表画像`,

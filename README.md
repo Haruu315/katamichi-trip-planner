@@ -1,5 +1,9 @@
 # みちのり（katamichi-trip-planner）— 格安乗り捨てレンタカー旅行検索アプリ
 
+> **オンラインデモ（ブラウザでそのまま試せます）**  
+> **https://haruu315.github.io/katamichi-trip-planner/**  
+> GitHub Pages 上で動作する静的デモ版です。公開リポジトリ内の合成フィクスチャ（架空の店舗・サンプル車両）から生成した `public/demo-catalog.json` を同梱し、経路探索（`searchTrips`）・場所サジェスト（`searchPlaces`）・観光スポット計算（`findSpotsAlongRoute`）をすべてブラウザ内で実行しています（掲載データはサンプルであり、実在の在庫ではありません）。
+
 > **非公式プロジェクトの明示**  
 > 本リポジトリは**トヨタ自動車株式会社・トヨタモビリティサービス株式会社・各トヨタレンタリース会社とは一切関係のない、非公式の個人開発プロジェクト**です。予約や決済の仲介は行っておらず、実際の予約は公式ページに記載された指定電話番号へ直接お問い合わせいただく必要があります。また、利用規約に配慮して公式サイトの画像および取得済み掲載データ（SQLite）はリポジトリに同梱していません。
 
@@ -66,8 +70,11 @@ npm run dev
 ### 本番ビルド・起動
 
 ```bash
-npm run build
+npm run build       # 通常サーバー版（dist/web + dist/server）
 npm start
+
+# GitHub Pages 向け静的デモ版（dist/pages、base: /katamichi-trip-planner/）
+npm run build:pages
 ```
 
 ### 検証コマンド

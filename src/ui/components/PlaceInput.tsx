@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Place } from '../../core/models.js';
+import { fetchPlaceSuggestions } from '../lib/client-api.js';
 
 type Props = {
   id: string;
@@ -22,12 +23,9 @@ export function PlaceInput({ id, name, value, placeholder, onChange, compact = f
     const controller = new AbortController();
     const timer = setTimeout(async () => {
       try {
-        const res = await fetch(`/api/places?q=${encodeURIComponent(value)}`, {
-          signal: controller.signal,
-        });
-        if (res.ok) {
-          const data = (await res.json()) as { places: Place[] };
-          setSuggestions(data.places);
+        const places = await fetchPlaceSuggestions(value, controller.signal);
+        if (!controller.signal.aborted) {
+          setSuggestions(places);
           setActiveIndex(-1);
         }
       } catch {

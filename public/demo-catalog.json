@@ -1,0 +1,992 @@
+{
+  "fetchedAt": "2026-12-02T15:00:00.000Z",
+  "listings": [
+    {
+      "id": "95174b8fd805c0c8",
+      "provider": "toyota",
+      "number": "デモ500わ0001",
+      "rawName": "カローラツーリングHV デモ500わ0001",
+      "vehicle": "corolla-touring",
+      "series": "corolla-family",
+      "label": "カローラ ツーリング",
+      "body": "ステーションワゴン",
+      "luxury": false,
+      "pickup": {
+        "id": "pickup-86a675c845db",
+        "company": "デモレンタリース東京",
+        "name": "デモ東京中央駅前店",
+        "prefecture": "東京都",
+        "city": "千代田区",
+        "address": "東京都千代田区デモ1-1-1",
+        "phone": "03-0000-0001",
+        "point": null,
+        "approximate": [
+          35.6812,
+          139.7671
+        ],
+        "hours": [
+          {
+            "from": "01-01",
+            "through": "12-31",
+            "open": 480,
+            "close": 1200
+          }
+        ],
+        "notes": "デモ用の架空店舗です",
+        "source": "https://cp.toyota.jp/rentacar/"
+      },
+      "returnLabel": "デモレンタリース大阪 返却可能店舗",
+      "returnCompany": "デモレンタリース大阪",
+      "returnSource": "https://cp.toyota.jp/rentacar/shoplist/demo-osaka.html",
+      "returns": [
+        {
+          "id": "shop-948e6ab08632",
+          "company": "デモレンタリース大阪",
+          "name": "デモ大阪みなみ店",
+          "prefecture": "大阪府",
+          "city": "大阪府大阪市",
+          "address": "大阪府大阪市中央区デモ1-6-1",
+          "phone": "06-0000-0002",
+          "point": null,
+          "approximate": [
+            34.7025,
+            135.4959
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-osaka.html"
+        },
+        {
+          "id": "shop-439ef3e28378",
+          "company": "デモレンタリース大阪",
+          "name": "デモ梅田駅前店",
+          "prefecture": "大阪府",
+          "city": "大阪府大阪市",
+          "address": "大阪府大阪市北区デモ2-7-2",
+          "phone": "06-0000-0012",
+          "point": null,
+          "approximate": [
+            34.7025,
+            135.4959
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-osaka.html"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-14",
+      "returnBy": null,
+      "seats": 5,
+      "transmission": "AT",
+      "winter": null,
+      "drivetrain": null,
+      "power": "HEV",
+      "etc": true,
+      "efficiency": null,
+      "licenseYears": null,
+      "equipment": [
+        "禁煙",
+        "ETC"
+      ],
+      "conditions": "禁煙 AT ETC 5人乗り",
+      "phone": "03-0000-0001",
+      "reservationOffice": "デモ東京中央駅前店",
+      "closed": false,
+      "source": "https://cp.toyota.jp/rentacar/",
+      "firstSeen": "2026-12-02T15:00:00.000Z",
+      "lastSeen": "2026-12-02T15:00:00.000Z"
+    },
+    {
+      "id": "17b5cb2418d99f59",
+      "provider": "toyota",
+      "number": "デモ300わ0002",
+      "rawName": "プリウス デモ300わ0002",
+      "vehicle": "prius",
+      "series": "prius-family",
+      "label": "プリウス",
+      "body": "セダン",
+      "luxury": false,
+      "pickup": {
+        "id": "pickup-2059b2bd8cf0",
+        "company": "デモレンタリース大阪",
+        "name": "デモ大阪みなみ店",
+        "prefecture": "大阪府",
+        "city": "大阪市",
+        "address": "大阪府大阪市中央区デモ1-6-1",
+        "phone": "06-0000-0002",
+        "point": null,
+        "approximate": [
+          34.7025,
+          135.4959
+        ],
+        "hours": [
+          {
+            "from": "01-01",
+            "through": "12-31",
+            "open": 480,
+            "close": 1200
+          }
+        ],
+        "notes": "デモ用の架空店舗です",
+        "source": "https://cp.toyota.jp/rentacar/"
+      },
+      "returnLabel": "デモレンタリース東京 返却可能店舗",
+      "returnCompany": "デモレンタリース東京",
+      "returnSource": "https://cp.toyota.jp/rentacar/shoplist/demo-tokyo.html",
+      "returns": [
+        {
+          "id": "shop-53fd95f694fe",
+          "company": "デモレンタリース東京",
+          "name": "デモ東京中央駅前店",
+          "prefecture": "東京都",
+          "city": "東京都千代田区",
+          "address": "東京都千代田区デモ1-1-1",
+          "phone": "03-0000-0001",
+          "point": null,
+          "approximate": [
+            35.6812,
+            139.7671
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-tokyo.html"
+        },
+        {
+          "id": "shop-335616f90d9c",
+          "company": "デモレンタリース東京",
+          "name": "デモ新宿西口店",
+          "prefecture": "東京都",
+          "city": "東京都新宿区",
+          "address": "東京都新宿区デモ2-2-2",
+          "phone": "03-0000-0003",
+          "point": null,
+          "approximate": [
+            35.6896,
+            139.7006
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-tokyo.html"
+        },
+        {
+          "id": "shop-f2df6787ca65",
+          "company": "デモレンタリース東京",
+          "name": "デモ品川駅前店",
+          "prefecture": "東京都",
+          "city": "東京都港区",
+          "address": "東京都港区デモ3-3-3",
+          "phone": "03-0000-0010",
+          "point": null,
+          "approximate": [
+            35.6285,
+            139.7388
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-tokyo.html"
+        }
+      ],
+      "start": "2026-12-11",
+      "end": "2026-12-16",
+      "returnBy": null,
+      "seats": null,
+      "transmission": "AT",
+      "winter": null,
+      "drivetrain": "4WD",
+      "power": null,
+      "etc": null,
+      "efficiency": null,
+      "licenseYears": null,
+      "equipment": [
+        "禁煙"
+      ],
+      "conditions": "禁煙 AT 4WD",
+      "phone": "06-0000-0002",
+      "reservationOffice": "デモ大阪みなみ店",
+      "closed": false,
+      "source": "https://cp.toyota.jp/rentacar/",
+      "firstSeen": "2026-12-02T15:00:00.000Z",
+      "lastSeen": "2026-12-02T15:00:00.000Z"
+    },
+    {
+      "id": "f1a20881abfc831f",
+      "provider": "toyota",
+      "number": "デモ500わ0003",
+      "rawName": "ヤリスクロスHV デモ500わ0003",
+      "vehicle": "yaris-cross",
+      "series": "yaris-family",
+      "label": "ヤリス クロス",
+      "body": "SUV",
+      "luxury": false,
+      "pickup": {
+        "id": "pickup-72d739c8616f",
+        "company": "デモレンタリース東京",
+        "name": "デモ新宿西口店",
+        "prefecture": "東京都",
+        "city": "新宿区",
+        "address": "東京都新宿区デモ2-2-2",
+        "phone": "03-0000-0003",
+        "point": null,
+        "approximate": [
+          35.6896,
+          139.7006
+        ],
+        "hours": [
+          {
+            "from": "01-01",
+            "through": "12-31",
+            "open": 480,
+            "close": 1200
+          }
+        ],
+        "notes": "デモ用の架空店舗です",
+        "source": "https://cp.toyota.jp/rentacar/"
+      },
+      "returnLabel": "デモレンタリース愛知 返却可能店舗",
+      "returnCompany": "デモレンタリース愛知",
+      "returnSource": "https://cp.toyota.jp/rentacar/shoplist/demo-aichi.html",
+      "returns": [
+        {
+          "id": "shop-997173b45b31",
+          "company": "デモレンタリース愛知",
+          "name": "デモ名古屋駅東店",
+          "prefecture": "愛知県",
+          "city": "愛知県名古屋市",
+          "address": "愛知県名古屋市中村区デモ1-4-1",
+          "phone": "052-000-0004",
+          "point": null,
+          "approximate": [
+            35.1709,
+            136.8815
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-aichi.html"
+        },
+        {
+          "id": "shop-5ee1963c2751",
+          "company": "デモレンタリース愛知",
+          "name": "デモ栄駅前店",
+          "prefecture": "愛知県",
+          "city": "愛知県名古屋市",
+          "address": "愛知県名古屋市中区デモ2-5-2",
+          "phone": "052-000-0014",
+          "point": null,
+          "approximate": [
+            35.1709,
+            136.8815
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-aichi.html"
+        }
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-15",
+      "returnBy": null,
+      "seats": null,
+      "transmission": "AT",
+      "winter": null,
+      "drivetrain": null,
+      "power": "HEV",
+      "etc": true,
+      "efficiency": null,
+      "licenseYears": null,
+      "equipment": [
+        "禁煙",
+        "ETC"
+      ],
+      "conditions": "禁煙 AT ETC",
+      "phone": "03-0000-0003",
+      "reservationOffice": "デモ新宿西口店",
+      "closed": false,
+      "source": "https://cp.toyota.jp/rentacar/",
+      "firstSeen": "2026-12-02T15:00:00.000Z",
+      "lastSeen": "2026-12-02T15:00:00.000Z"
+    },
+    {
+      "id": "422b8b854646135e",
+      "provider": "toyota",
+      "number": "車両番号0004",
+      "rawName": "ノア 車両番号0004",
+      "vehicle": "noah",
+      "series": "noah",
+      "label": "ノア",
+      "body": "ミニバン",
+      "luxury": false,
+      "pickup": {
+        "id": "pickup-25197c9088fb",
+        "company": "デモレンタリース愛知",
+        "name": "デモ名古屋駅東店",
+        "prefecture": "愛知県",
+        "city": "名古屋市",
+        "address": "愛知県名古屋市中村区デモ1-4-1",
+        "phone": "052-000-0004",
+        "point": null,
+        "approximate": [
+          35.1709,
+          136.8815
+        ],
+        "hours": [
+          {
+            "from": "01-01",
+            "through": "12-31",
+            "open": 480,
+            "close": 1200
+          }
+        ],
+        "notes": "デモ用の架空店舗です",
+        "source": "https://cp.toyota.jp/rentacar/"
+      },
+      "returnLabel": "デモレンタリース東京 返却可能店舗",
+      "returnCompany": "デモレンタリース東京",
+      "returnSource": "https://cp.toyota.jp/rentacar/shoplist/demo-tokyo.html",
+      "returns": [
+        {
+          "id": "shop-53fd95f694fe",
+          "company": "デモレンタリース東京",
+          "name": "デモ東京中央駅前店",
+          "prefecture": "東京都",
+          "city": "東京都千代田区",
+          "address": "東京都千代田区デモ1-1-1",
+          "phone": "03-0000-0001",
+          "point": null,
+          "approximate": [
+            35.6812,
+            139.7671
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-tokyo.html"
+        },
+        {
+          "id": "shop-335616f90d9c",
+          "company": "デモレンタリース東京",
+          "name": "デモ新宿西口店",
+          "prefecture": "東京都",
+          "city": "東京都新宿区",
+          "address": "東京都新宿区デモ2-2-2",
+          "phone": "03-0000-0003",
+          "point": null,
+          "approximate": [
+            35.6896,
+            139.7006
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-tokyo.html"
+        },
+        {
+          "id": "shop-f2df6787ca65",
+          "company": "デモレンタリース東京",
+          "name": "デモ品川駅前店",
+          "prefecture": "東京都",
+          "city": "東京都港区",
+          "address": "東京都港区デモ3-3-3",
+          "phone": "03-0000-0010",
+          "point": null,
+          "approximate": [
+            35.6285,
+            139.7388
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-tokyo.html"
+        }
+      ],
+      "start": "2026-12-13",
+      "end": "2026-12-17",
+      "returnBy": null,
+      "seats": 7,
+      "transmission": "AT",
+      "winter": null,
+      "drivetrain": null,
+      "power": null,
+      "etc": null,
+      "efficiency": null,
+      "licenseYears": null,
+      "equipment": [
+        "禁煙"
+      ],
+      "conditions": "禁煙 AT 7人乗り",
+      "phone": "052-000-0004",
+      "reservationOffice": "デモ名古屋駅東店",
+      "closed": false,
+      "source": "https://cp.toyota.jp/rentacar/",
+      "firstSeen": "2026-12-02T15:00:00.000Z",
+      "lastSeen": "2026-12-02T15:00:00.000Z"
+    },
+    {
+      "id": "875a526a0b8c3cc3",
+      "provider": "toyota",
+      "number": "デモ300わ0005",
+      "rawName": "クラウンスポーツHV デモ300わ0005",
+      "vehicle": "crown-sport",
+      "series": "crown",
+      "label": "クラウン スポーツ",
+      "body": "SUV",
+      "luxury": true,
+      "pickup": {
+        "id": "pickup-9d0aec65cd3d",
+        "company": "デモレンタリース東京",
+        "name": "デモ池袋駅前店",
+        "prefecture": "東京都",
+        "city": "豊島区",
+        "address": null,
+        "phone": "03-0000-0005",
+        "point": null,
+        "approximate": [
+          35.7295,
+          139.7109
+        ],
+        "hours": [],
+        "notes": null,
+        "source": "https://cp.toyota.jp/rentacar/"
+      },
+      "returnLabel": "デモレンタリース大阪 返却可能店舗",
+      "returnCompany": "デモレンタリース大阪",
+      "returnSource": "https://cp.toyota.jp/rentacar/shoplist/demo-osaka.html",
+      "returns": [
+        {
+          "id": "shop-948e6ab08632",
+          "company": "デモレンタリース大阪",
+          "name": "デモ大阪みなみ店",
+          "prefecture": "大阪府",
+          "city": "大阪府大阪市",
+          "address": "大阪府大阪市中央区デモ1-6-1",
+          "phone": "06-0000-0002",
+          "point": null,
+          "approximate": [
+            34.7025,
+            135.4959
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-osaka.html"
+        },
+        {
+          "id": "shop-439ef3e28378",
+          "company": "デモレンタリース大阪",
+          "name": "デモ梅田駅前店",
+          "prefecture": "大阪府",
+          "city": "大阪府大阪市",
+          "address": "大阪府大阪市北区デモ2-7-2",
+          "phone": "06-0000-0012",
+          "point": null,
+          "approximate": [
+            34.7025,
+            135.4959
+          ],
+          "hours": [
+            {
+              "from": "01-01",
+              "through": "12-31",
+              "open": 480,
+              "close": 1200
+            }
+          ],
+          "notes": "デモ用の架空店舗です",
+          "source": "https://cp.toyota.jp/rentacar/shoplist/demo-osaka.html"
+        }
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "returnBy": null,
+      "seats": null,
+      "transmission": "AT",
+      "winter": null,
+      "drivetrain": null,
+      "power": "HEV",
+      "etc": null,
+      "efficiency": null,
+      "licenseYears": null,
+      "equipment": [
+        "禁煙"
+      ],
+      "conditions": "禁煙 AT",
+      "phone": "03-0000-0005",
+      "reservationOffice": "デモ池袋駅前店",
+      "closed": true,
+      "source": "https://cp.toyota.jp/rentacar/",
+      "firstSeen": "2026-12-02T15:00:00.000Z",
+      "lastSeen": "2026-12-02T15:00:00.000Z"
+    }
+  ],
+  "warnings": [],
+  "pricing": {
+    "tiers": [
+      {
+        "hours": 24,
+        "yen": 2200
+      },
+      {
+        "hours": 48,
+        "yen": 4400
+      }
+    ],
+    "maxHours": 48,
+    "waiverDaily": 1100,
+    "oneWayIncluded": true,
+    "source": "https://cp.toyota.jp/rentacar/"
+  },
+  "state": "ready",
+  "error": null,
+  "photos": {
+    "crown-crossover": [
+      {
+        "url": "/vehicles/crown-crossover.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_CROSSOVER_RS%22Advanced%22_(5AA-TZSH35-AETAT(F))_(1).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "クラウン クロスオーバー（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "crown-sport": [
+      {
+        "url": "/vehicles/crown-sport.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN%22SPORT_Z%22_(6AA-AZSH36W-BNXGB)_%26_CROWN%22CROSOVER_RS_Advanced%22_(5AA-TZSH35-AETAT(F)).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "クラウン スポーツ（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "crown-estate": [
+      {
+        "url": "/vehicles/crown-estate.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Estate_01.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "author": "Mytho88",
+        "takenFor": "クラウン エステート（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "crown-sedan": [
+      {
+        "url": "/vehicles/crown-sedan.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_HEV_Z_(6AA-AZSH32-CEVGB)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "クラウン セダン（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "crown": [
+      {
+        "url": "/vehicles/crown.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_CROWN_2.5_HYBRID_RS_(6AA-AZSH20-AEXAB)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "クラウン（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "alphard": [
+      {
+        "url": "/vehicles/alphard.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Alphard_(2002)_-_front.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "author": "Andrew Bone",
+        "takenFor": "アルファード（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "vellfire": [
+      {
+        "url": "/vehicles/vellfire.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_VELLFIRE_3.5Z%22GOLDEN_EYES_II%22_(GGH20W)_front.JPG",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "ヴェルファイア（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "yaris": [
+      {
+        "url": "/vehicles/yaris.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_YARIS_HYBRID_G_2WD_(6AA-MXPH10-AHXGB)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "ヤリス（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "yaris-cross": [
+      {
+        "url": "/vehicles/yaris-cross.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_YARIS_CROSS_HYBRID_Z_2WD_(6AA-MXPJ10-BHXGB)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "ヤリス クロス（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "aqua": [
+      {
+        "url": "/vehicles/aqua.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_AQUA_G_2WD_(6AA-MXPK11-AHXGB)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "アクア（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "sienta": [
+      {
+        "url": "/vehicles/sienta.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Sienta_1.5_V_NSP170R_(20190622).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "オーバードライブ83",
+        "takenFor": "シエンタ（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "corolla-touring": [
+      {
+        "url": "/vehicles/corolla-touring.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swace_1X7A0433.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Alexander Migl",
+        "takenFor": "カローラ ツーリング（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "corolla-cross": [
+      {
+        "url": "/vehicles/corolla-cross.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_CROSS_HYBRID_Z_2WD_(6AA-ZVG11-KHXEB)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "カローラ クロス（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "corolla-sport": [
+      {
+        "url": "/vehicles/corolla-sport.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_GR_Sport_Hybrid_Genf_2019_1Y7A5579.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Alexander Migl",
+        "takenFor": "カローラ スポーツ（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "corolla-fielder": [
+      {
+        "url": "/vehicles/corolla-fielder.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_FIELDER_HYBRID_G%22W%C3%97B%22_(DAA-NKE165G)_front.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "カローラ フィールダー（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "corolla": [
+      {
+        "url": "/vehicles/corolla.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_COROLLA_HYBRID_W%C3%97B_2WD_(6AA-ZWE211-AEXSB)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "カローラ（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "prius": [
+      {
+        "url": "/vehicles/prius.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_Z_2WD_(6AA-MXWH60-AHXHB)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "プリウス（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "roomy": [
+      {
+        "url": "/vehicles/roomy.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_ROOMY_X%22S%22_(DBA-M900A-AGBME)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "ルーミー（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "noah": [
+      {
+        "url": "/vehicles/noah.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Noah_TRD_2019.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Jared Cabot",
+        "takenFor": "ノア（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "voxy": [
+      {
+        "url": "/vehicles/voxy.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Voxy_R90_Hybrid_S-Z.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "TTTNIS",
+        "takenFor": "ヴォクシー（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "probox": [
+      {
+        "url": "/vehicles/probox.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_Probox_Van_DX.jpg",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "author": "TTTNIS",
+        "takenFor": "プロボックス（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "townace": [
+      {
+        "url": "/vehicles/townace.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_TOWNACE_DX_2WD_(5BF-S403M-ZQDFJD)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "タウンエース（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "hiace": [
+      {
+        "url": "/vehicles/hiace.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2017_Toyota_HiAce_(TRH201R)_LWB_van_(2018-10-01)_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "EurovisionNim",
+        "takenFor": "ハイエース（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "rav4": [
+      {
+        "url": "/vehicles/rav4.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_5th_Adventure_Front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "マダムのおじいちゃん",
+        "takenFor": "RAV4（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "harrier": [
+      {
+        "url": "/vehicles/harrier.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_HYBRID_Z%22Leather_Package%222WD_(6AA-AXUH80-ANXSB(S))_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "ハリアー（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "raize": [
+      {
+        "url": "/vehicles/raize.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_RAIZE_X%22S%222WD_(5BA-A200A-GBLV(S))_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "ライズ（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "mira-es": [
+      {
+        "url": "/vehicles/mira-es.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_Mira_e-S_X%22SA_III%22_(DBA-LA350S)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "ミライース（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "gr86": [
+      {
+        "url": "/vehicles/gr86.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_GR86_RZ_(3BA-ZN8-A2E8)_front.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "GR86（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ],
+    "bz4x": [
+      {
+        "url": "/vehicles/bz4x.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Toyota_bZ4X_Z_(ZAA-XEAM10-MWDHS)_front.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "author": "Tokumeigakarinoaoshima",
+        "takenFor": "bZ4X（代表画像・実車と年式・色・グレードが異なる場合があります）",
+        "kind": "exterior",
+        "obtained": "2026-12-01",
+        "modification": "Wikimedia Commons 800pxサムネイルをローカルキャッシュとして利用"
+      }
+    ]
+  },
+  "now": "2026-12-02T15:00:00.000Z"
+}

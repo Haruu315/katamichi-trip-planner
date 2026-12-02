@@ -1,2 +1,10 @@
 /// <reference types="vite/client" />
 declare module '*.css';
+
+interface ImportMetaEnv {
+  readonly VITE_STATIC_DEMO?: string;
+}
+
+interface ImportMeta {
+  readonly env: ImportMetaEnv;
+}

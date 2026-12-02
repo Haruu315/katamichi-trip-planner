@@ -41,6 +41,7 @@ import { TripCard } from './components/TripCard.js';
 import { TripDetailDialog } from './components/TripDetailDialog.js';
 import { VehicleCard } from './components/VehicleCard.js';
 import { VehicleDetailDialog } from './components/VehicleDetailDialog.js';
+import { fetchCatalogData, IS_STATIC_DEMO, resolveAssetUrl } from './lib/client-api.js';
 import {
   loadBookingMap,
   loadFavorites,
@@ -101,11 +102,7 @@ export function App() {
       if (force) setRefreshing(true);
       else setLoading(true);
       setFetchError(null);
-      const res = await fetch(force ? '/api/refresh' : '/api/catalog', {
-        method: force ? 'POST' : 'GET',
-      });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = (await res.json()) as Catalog;
+      const data = await fetchCatalogData(force);
       setCatalog(data);
     } catch (err) {
       setFetchError(err instanceof Error ? err.message : 'データの読み込みに失敗しました');
@@ -402,7 +399,7 @@ export function App() {
       <header className="site-header">
         <div className="site-header__inner">
           <a
-            href="/"
+            href={import.meta.env.BASE_URL}
             className="brand"
             onClick={e => {
               e.preventDefault();
@@ -410,7 +407,7 @@ export function App() {
               resetCriteria();
             }}
           >
-            <img src="/mark.svg" alt="" width={30} height={30} className="brand__logo" />
+            <img src={resolveAssetUrl('/mark.svg')} alt="" width={30} height={30} className="brand__logo" />
             <div>
               <span className="brand__title">みちのり</span>
               <span className="brand__sub">格安乗り捨てレンタカーから旅行先と帰り道を発見</span>
@@ -419,23 +416,26 @@ export function App() {
 
           <div className="header-actions">
             {catalog && (
-              <span className={`status-pill${catalog.state !== 'ready' ? ' status-pill--stale' : ''}`}>
+              <span className={`status-pill${!IS_STATIC_DEMO && catalog.state !== 'ready' ? ' status-pill--stale' : ''}`}>
                 <span className="status-dot" aria-hidden="true" />
                 <span className="num">
-                  {catalog.state === 'ready' ? '更新' : '前回取得'} {jstTime(Date.parse(catalog.fetchedAt))}（受付中{' '}
-                  {searchResult?.activeListings ?? 0}台）
+                  {IS_STATIC_DEMO
+                    ? `サンプルデータ（受付中 ${searchResult?.activeListings ?? 0}台）`
+                    : `${catalog.state === 'ready' ? '更新' : '前回取得'} ${jstTime(Date.parse(catalog.fetchedAt))}（受付中 ${searchResult?.activeListings ?? 0}台）`}
                 </span>
               </span>
             )}
-            <button
-              type="button"
-              className="btn btn--sm"
-              disabled={refreshing}
-              onClick={() => loadCatalog(true)}
-            >
-              <RefreshCw size={14} aria-hidden="true" />
-              {refreshing ? '更新中...' : '最新取得'}
-            </button>
+            {!IS_STATIC_DEMO && (
+              <button
+                type="button"
+                className="btn btn--sm"
+                disabled={refreshing}
+                onClick={() => loadCatalog(true)}
+              >
+                <RefreshCw size={14} aria-hidden="true" />
+                {refreshing ? '更新中...' : '最新取得'}
+              </button>
+            )}
             <button type="button" className="btn btn--sm" onClick={shareCurrentUrl}>
               <Share2 size={14} aria-hidden="true" />
               共有URL
@@ -473,6 +473,15 @@ export function App() {
             );
           })}
         </nav>
+
+        {IS_STATIC_DEMO && (
+          <div className="notice-banner" role="note">
+            <span>
+              <strong>静的デモ版：</strong>
+              公開リポジトリの合成フィクスチャ（架空の店舗・サンプル車両）で動作しており、実在の在庫ではありません。経路探索・場所サジェスト・観光スポット計算はすべてブラウザ内で実行しています。
+            </span>
+          </div>
+        )}
 
         {/* Live status region */}
         <div aria-live="polite" className="visually-hidden">
